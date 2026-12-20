@@ -44,11 +44,11 @@
     <section class="showroom section-wrap" id="spaces">
       <div class="section-heading"><div><p class="eyebrow">STEP INSIDE</p><h2>Explore the <em>showroom.</em></h2></div><p>Move around a sample room in 3D. Drag to look around and use the controls to find your angle.</p></div>
       <div class="viewer-shell">
-        <div class="viewer-top"><span><i class="live-dot"></i> INTERACTIVE 3D ROOM</span><span id="viewerStatus">LOADING EXPERIENCE…</span></div>
+        <div class="viewer-top"><span><i class="live-dot"></i> GRAVIX FULL-HOUSE 3D SHOWROOM</span><span id="viewerStatus">LOADING HOUSE…</span></div>
         <div id="roomViewer" aria-label="Interactive 3D living room viewer"><div class="viewer-fallback"><div class="fallback-room"><div class="fallback-wall"></div><div class="fallback-floor"></div><div class="fallback-sofa"></div><div class="fallback-table"></div><div class="fallback-plant">✦</div></div></div></div>
-        <div class="viewer-controls"><div><strong>THE MODERN LIVING ROOM</strong><small>Warm oak · Soft neutrals · Natural light</small></div><div class="view-buttons"><button class="view-btn active" data-view="wide">Wide view</button><button class="view-btn" data-view="front">Front view</button><button class="view-btn" data-view="side">Side view</button></div></div>
+        <div class="viewer-controls"><div><strong>THE GRAVIX MODERN FAMILY HOME</strong><small>Six connected spaces · Garden · Driveway · Furnished interiors</small></div><div class="view-buttons"><button class="view-btn active" data-house-view="outside">Exterior</button><button class="view-btn" data-house-view="dollhouse">Open house</button><button class="view-btn" data-house-view="living">Living</button><button class="view-btn" data-house-view="kitchen">Kitchen</button><button class="view-btn" data-house-view="bedrooms">Bedrooms</button></div><div class="view-buttons"><button class="view-btn" id="roofToggle">Hide roof</button><button class="view-btn" id="resetHouse">Reset view</button></div></div>
       </div>
-      <p class="viewer-hint">↔ Drag to rotate · Pinch or scroll to zoom · Two fingers to pan</p>
+      <p class="viewer-hint">↔ Drag to orbit around the whole house · Pinch to zoom · Choose a room to inspect · Open house hides the roof</p>
     </section>
 
     <section class="collection section-wrap" id="collection">
@@ -71,6 +71,6 @@
   <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">G<span>H</span></span><span class="brand-name">GRAVIX <b>HOME</b><small>ARCHITECTURE · INTERIORS</small></span></a><p>Spaces made personal.</p><span>© 2026 GRAVIX HOME · KAMPALA, UGANDA</span></footer>
 
   <div class="cart-overlay" id="cartOverlay"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag"><div class="cart-head"><div><p class="eyebrow">YOUR SELECTION</p><h2>Shopping bag</h2></div><button id="cartClose" aria-label="Close bag">✕</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely.</p></div><div class="cart-bottom"><div class="cart-total"><span>Subtotal</span><strong id="cartTotal">UGX 0</strong></div><button class="button button-dark checkout" id="checkoutButton">Enquire about these pieces ↗</button><small>Prototype only. No payment is collected.</small></div></aside>
-  <script type="module" src="script.js"></script>
+  <script type="module" src="house.js"></script>
 </body>
 </html>
