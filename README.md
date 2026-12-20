@@ -1,35 +1,24 @@
-# GRAVIX HOME
+# GRAVIX LIBRARY
 
-**3D Architecture & Furniture Experience**
+An immersive, browser-based 3D library prototype inspired by the user's supplied video.
 
-GRAVIX HOME is a mobile-friendly architecture and furniture showroom prototype.
+## Experience
+- Long central library aisle with tall wooden shelves on both sides
+- Hundreds of individually modelled books with designed covers and spines
+- Tiled floor, ceiling panels, warm overhead lighting and a feature wall
+- Mouse or touch dragging to look around
+- W/A/S/D or arrow keys to walk; on-screen arrow controls on mobile
+- Tap or click a book to open its title, author and description panel
+- Reset view and a short controls guide
 
-## Current build
-- Full-house 3D architectural model rather than a single-room demo
-- Rotatable exterior view with zoom controls
-- Open-house/dollhouse view with removable roof
-- Focus views for the living room, kitchen and bedrooms
-- Interior partitions, windows, entrance, doors, furniture, bathroom fittings and lighting
-- Garden, landscaping, walkway and driveway
-- Furniture catalogue with category filters
-- Shopping bag and email enquiry handoff (no payment processing)
+## Run
+Open `index.html` with a local web server or Acode Preview. Internet access is required for the Three.js module and Google Fonts CDN.
 
-## Run in Acode
-1. Open or clone this repository in Acode.
-2. Keep `index.html`, `style.css`, and `house.js` in the same folder.
-3. Open `index.html` and use Acode Preview.
-4. Keep an internet connection for the Three.js CDN, Google Fonts and remote catalogue photography.
-
-## Controls
-- Drag to rotate the house; pinch to zoom on a touchscreen.
-- Choose Exterior, Open house, Living, Kitchen or Bedrooms.
-- Hide roof / Show roof reveals or covers the interior.
-- Reset view returns to the exterior.
-
-## Important limitations
-This is an early procedural 3D prototype, not yet a photorealistic architectural visualization. The current model uses generated geometry and basic materials. It does not yet provide true first-person walking between rooms, detailed photorealistic textures, realistic asset models, floor-plan measurements, or live product inventory. Those are the next development stages and need real visual testing on a device before being described as complete.
-
-Product names and UGX prices are sample catalogue data. The enquiry bag does not collect payment or store orders.
+## Important prototype notes
+- Book cover artwork is currently generated in the browser from typography and colour palettes. It is not a verified scan or photograph of each publisher's actual cover.
+- Book records are sample descriptions for a visual prototype, not live stock or a verified catalogue.
+- The library uses procedural 3D geometry and is not yet photorealistic. The supplied video is the visual target; detailed real book-cover images, richer shelf materials, lighting refinement, and performance testing on a low-end Android phone remain future work.
+- No payments, accounts, or checkout are implemented.
 
 ## Stack
-HTML · CSS · JavaScript · Three.js (CDN)
+HTML, CSS, JavaScript, Three.js (CDN).
